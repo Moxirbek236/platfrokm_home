@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>URelocation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandBg: "#FBFBFB",
+            brandText: "#32333D",
+            brandMuted: "#5B6574",
+            brandGreen: "#5EB083",
+            brandPeach: "#FFBB8A",
+            brandPeachSoft: "#FFF6EF",
+            brandBlue: "#85B8E7",
+            brandLine: "#BFCCDF",
+            brandFooter: "#2A3034"
+          },
+          fontFamily: {
+            sans: ["Plus Jakarta Sans", "sans-serif"]
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="overflow-x-hidden bg-brandBg font-sans text-brandText antialiased">
+  <div class="relative overflow-hidden">
+    <div class="pointer-events-none absolute left-[3%] top-[180px] h-[265px] w-[265px] rounded-full bg-[#F3F3F3]"></div>
+    <div class="pointer-events-none absolute right-[10%] top-[210px] h-40 w-40 rounded-full bg-[#CACACA]/10"></div>
+    <div class="pointer-events-none absolute right-[26%] top-[360px] h-9 w-9 rounded-full bg-[#F7F7F7]"></div>
+    <div class="pointer-events-none absolute right-[11%] top-[1760px] h-[18px] w-[18px] rounded-full bg-[#F7F7F7]"></div>
+
+    <header class="mx-auto flex w-full max-w-[1240px] flex-wrap items-center justify-center gap-9 px-4 pb-6 pt-11 sm:px-6 xl:flex-nowrap xl:justify-between">
+      <a href="#" class="flex flex-wrap items-center justify-center gap-[18px] text-center xl:flex-nowrap xl:justify-start xl:text-left">
+        <span class="relative h-12 w-[76px] shrink-0" aria-hidden="true">
+          <span class="absolute left-0 top-0 h-[22px] w-[66px] rounded-full border-[3px] border-brandGreen"></span>
+          <span class="absolute bottom-0 left-0 h-[22px] w-[66px] rounded-full border-[3px] border-brandPeach"></span>
+        </span>
+        <span class="text-[30px] font-bold tracking-[-0.03em] text-brandText">URelocation</span>
+        <span class="hidden h-[58px] w-px rotate-[12deg] bg-brandLine md:block" aria-hidden="true"></span>
+        <span class="max-w-full text-[13px] leading-[1.7] text-brandMuted md:max-w-[166px]">One platform meeting all your relocation needs</span>
+      </a>
+
+      <nav class="flex flex-wrap items-center justify-center gap-x-6 gap-y-4 text-base xl:gap-[58px]" aria-label="Asosiy menu">
+        <a href="#" class="inline-flex items-center gap-2 text-brandGreen">Home</a>
+        <a href="#" class="inline-flex items-center gap-2 text-brandText">
+          <span>Services</span>
+          <span class="h-[7px] w-[7px] translate-y-[-2px] rotate-45 border-b-[1.5px] border-r-[1.5px] border-current"></span>
+        </a>
+        <a href="#" class="inline-flex items-center gap-2 text-brandText">Blog</a>
+        <a href="#" class="inline-flex items-center gap-2 text-brandText">Contact</a>
+      </nav>
+
+      <a href="#" class="inline-flex min-h-[60px] min-w-[230px] items-center justify-center gap-2 rounded-full bg-brandGreen px-8 text-base font-medium text-white shadow-[0_18px_30px_rgba(94,176,131,0.28)] transition duration-200 hover:-translate-y-0.5">
+        <svg class="h-[18px] w-[18px]" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <path d="M2 9H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+          <path d="M9 4L14 9L9 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+        </svg>
+        <span>Take a scoring test</span>
+      </a>
+    </header>
+
+    <main>
+      <section class="mx-auto grid w-full max-w-[1240px] gap-10 px-4 py-9 pb-28 sm:px-6 xl:grid-cols-[minmax(0,1fr)_minmax(420px,520px)] xl:items-center">
+        <div class="text-center xl:text-left">
+          <p class="mb-5 inline-flex rounded-full bg-brandGreen/15 px-[18px] py-[10px] text-sm font-semibold text-[#2E8F67]">Global Talent Visa</p>
+          <h1 class="mx-auto max-w-[640px] text-[clamp(48px,6.2vw,70px)] leading-[1.08] tracking-[-0.045em] xl:mx-0">
+            One platform
+            <span class="block text-[#86C29F]">meeting all your</span>
+            <span class="block text-brandBlue">relocation needs</span>
+          </h1>
+          <p class="mx-auto mt-6 max-w-[470px] text-2xl leading-[1.58] text-brandMuted xl:mx-0">
+            Get a Global Talent Visa and relocate to the UK. Start your journey now.
+          </p>
+
+          <div class="mt-[34px] flex flex-wrap items-center justify-center gap-6 xl:justify-start">
+            <a href="#" class="inline-flex min-h-[72px] items-center justify-center gap-2 rounded-full bg-brandPeach px-[34px] text-base font-medium text-white shadow-[0_18px_30px_rgba(255,187,138,0.34)] transition duration-200 hover:-translate-y-0.5 max-sm:w-full">
+              <svg class="h-[18px] w-[18px]" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M2 9H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                <path d="M9 4L14 9L9 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg>
+              <span>Take a scoring test</span>
+            </a>
+            <p class="max-w-[290px] text-center text-base leading-[1.65] text-[#C7D0DB] xl:text-left">
+              Evaluate your chances and get detailed feedback from our team.
+            </p>
+          </div>
+        </div>
+
+        <div class="relative mx-auto min-h-[300px] w-full max-w-[520px] sm:min-h-[360px] xl:min-h-[470px]" aria-hidden="true">
+          <div class="absolute inset-y-7 left-10 right-0 overflow-hidden rounded-[40px]">
+            <div class="absolute right-0 top-3 h-[360px] w-[360px] rounded-full border-[34px] border-[#FFE7D8]/80"></div>
+            <div class="absolute right-[48px] top-0 h-full w-px bg-[#FFD9C0]/60"></div>
+            <div class="absolute right-[92px] top-0 h-full w-px bg-[#FFD9C0]/60"></div>
+            <div class="absolute right-[136px] top-0 h-full w-px bg-[#FFD9C0]/60"></div>
+          </div>
+
+          <div class="absolute right-[110px] top-[10px] z-10 rounded-full bg-white/95 px-[18px] py-3 text-sm font-semibold text-brandText shadow-[0_20px_45px_rgba(95,107,124,0.09)] sm:right-[210px] sm:top-[54px]">
+            Visa support
+          </div>
+          <div class="absolute bottom-5 left-[10px] z-10 rounded-full bg-white/95 px-[18px] py-3 text-sm font-semibold text-brandText shadow-[0_20px_45px_rgba(95,107,124,0.09)] sm:bottom-11 sm:left-[30px]">
+            Relocation flow
+          </div>
+          <img src="images/hero-traveler.png" alt="" class="absolute bottom-[18px] right-[10px] w-full max-w-[470px] drop-shadow-[0_20px_40px_rgba(112,116,122,0.12)]">
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-[1240px] px-4 pb-[92px] pt-[54px] sm:px-6">
+        <div class="mb-12 max-w-[870px]">
+          <h2 class="text-[clamp(36px,5vw,60px)] leading-[1.2] tracking-[-0.03em]">Immigration made easy</h2>
+          <p class="mt-[18px] text-2xl leading-[1.58] text-brandMuted">
+            URelocation simplifies the visa process for you and your international employees. We'll handle the fine details so you can focus on other tasks.
+          </p>
+        </div>
+
+        <div class="grid gap-[34px]">
+          <article class="grid items-center gap-[26px] xl:grid-cols-[minmax(0,1fr)_minmax(320px,505px)] xl:gap-[70px]">
+            <div>
+              <h3 class="mb-[18px] text-4xl leading-[1.22]">Fast Service</h3>
+              <p class="max-w-[505px] text-lg leading-[1.84] text-brandMuted">
+                We research, build, submit, and get approved visas in a fraction of the time while working around your timelines.
+              </p>
+            </div>
+            <div class="relative flex min-h-[329px] items-center justify-center">
+              <div class="absolute right-[-78px] top-[-36px] -z-10 h-[265px] w-[265px] rounded-full bg-[#F5F5F5]"></div>
+              <img src="images/feature-workspace.png" alt="" class="h-[329px] w-full max-w-[505px] rounded-[20px] bg-[#F2F4F7] object-cover shadow-[0_20px_45px_rgba(95,107,124,0.09)]">
+            </div>
+          </article>
+
+          <article class="grid items-center gap-[26px] xl:grid-cols-[minmax(320px,505px)_minmax(0,1fr)] xl:gap-[70px]">
+            <div class="xl:order-2">
+              <h3 class="mb-[18px] text-4xl leading-[1.22]">Full control and visibility</h3>
+              <p class="max-w-[505px] text-lg leading-[1.84] text-brandMuted">
+                Our intuitive platform guides you and your employee through every step of the immigration process, with at-a-glance status updates along the way.
+              </p>
+            </div>
+            <div class="relative flex min-h-[329px] items-center justify-center xl:order-1">
+              <div class="absolute bottom-[-50px] left-[-88px] -z-10 h-[265px] w-[265px] rounded-full border-[28px] border-[#F5F5F5] bg-transparent"></div>
+              <img src="images/feature-profile.png" alt="" class="h-[329px] w-full max-w-[505px] rounded-[20px] bg-[#F2F4F7] object-cover shadow-[0_20px_45px_rgba(95,107,124,0.09)]">
+            </div>
+          </article>
+
+          <article class="grid items-center gap-[26px] xl:grid-cols-[minmax(0,1fr)_minmax(320px,505px)] xl:gap-[70px]">
+            <div>
+              <h3 class="mb-[18px] text-4xl leading-[1.22]">Personalized case managers</h3>
+              <p class="max-w-[505px] text-lg leading-[1.84] text-brandMuted">
+                Feel confident with our team of global mobility experts. They're on hand to answer all your questions, letting you focus on what really matters.
+              </p>
+            </div>
+            <div class="relative flex min-h-[329px] items-center justify-center">
+              <div class="absolute right-[-78px] top-[-36px] -z-10 h-[265px] w-[265px] rounded-full bg-[#F5F5F5]"></div>
+              <img src="images/feature-team.png" alt="" class="h-[329px] w-full max-w-[505px] rounded-[20px] bg-[#F2F4F7] object-cover shadow-[0_20px_45px_rgba(95,107,124,0.09)]">
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-[1240px] px-4 pb-[94px] pt-6 sm:px-6">
+        <div class="mx-auto mb-12 max-w-[870px] text-center">
+          <h2 class="text-[clamp(36px,5vw,60px)] leading-[1.2] tracking-[-0.03em]">Who has relocated with the help of Immigram?</h2>
+          <p class="mt-[18px] text-2xl leading-[1.58] text-brandMuted">You can be next. Start your relocation journey now.</p>
+        </div>
+
+        <div class="mb-7 flex flex-col items-center justify-center gap-6 sm:flex-row">
+          <button type="button" aria-label="Oldingi" class="hidden h-[55px] w-[55px] items-center justify-center rounded-full bg-white shadow-[0_15px_20px_rgba(106,122,129,0.09)] xl:inline-flex">
+            <span class="h-3 w-3 rotate-[-135deg] border-b-2 border-r-2 border-[#4B587C]"></span>
+          </button>
+          <a href="#" class="inline-flex min-h-[42px] items-center justify-center rounded-full bg-brandPeach px-[18px] py-[10px] text-sm font-medium text-white shadow-[0_18px_30px_rgba(255,187,138,0.34)] transition duration-200 hover:-translate-y-0.5">
+            View all
+          </a>
+          <button type="button" aria-label="Keyingi" class="hidden h-[55px] w-[55px] items-center justify-center rounded-full bg-white shadow-[0_15px_20px_rgba(106,122,129,0.09)] xl:inline-flex">
+            <span class="h-3 w-3 rotate-45 border-b-2 border-r-2 border-[#4B587C]"></span>
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
+          <article class="text-center">
+            <div class="h-[230px] rounded-[20px] bg-gradient-to-b from-[#F6F8FB] to-[#FFF2E7] p-[10px] shadow-[0_20px_45px_rgba(95,107,124,0.09)] max-md:h-[180px]">
+              <img src="images/role-1.png" alt="" class="h-full w-full rounded-[14px] object-cover">
+            </div>
+            <h3 class="mt-[14px] text-lg font-normal leading-[1.6] text-brandMuted">Developer</h3>
+          </article>
+          <article class="text-center">
+            <div class="h-[230px] rounded-[20px] bg-gradient-to-b from-[#F6F8FB] to-[#FFF2E7] p-[10px] shadow-[0_20px_45px_rgba(95,107,124,0.09)] max-md:h-[180px]">
+              <img src="images/role-2.png" alt="" class="h-full w-full rounded-[14px] object-cover">
+            </div>
+            <h3 class="mt-[14px] text-lg font-normal leading-[1.6] text-brandMuted">Data scientists</h3>
+          </article>
+          <article class="text-center">
+            <div class="h-[230px] rounded-[20px] bg-gradient-to-b from-[#F6F8FB] to-[#FFF2E7] p-[10px] shadow-[0_20px_45px_rgba(95,107,124,0.09)] max-md:h-[180px]">
+              <img src="images/role-3.png" alt="" class="h-full w-full rounded-[14px] object-cover">
+            </div>
+            <h3 class="mt-[14px] text-lg font-normal leading-[1.6] text-brandMuted">UI designer</h3>
+          </article>
+          <article class="text-center">
+            <div class="h-[230px] rounded-[20px] bg-gradient-to-b from-[#F6F8FB] to-[#FFF2E7] p-[10px] shadow-[0_20px_45px_rgba(95,107,124,0.09)] max-md:h-[180px]">
+              <img src="images/role-4.png" alt="" class="h-full w-full rounded-[14px] object-cover">
+            </div>
+            <h3 class="mt-[14px] text-lg font-normal leading-[1.6] text-brandMuted">Game developer</h3>
+          </article>
+          <article class="text-center">
+            <div class="h-[230px] rounded-[20px] bg-gradient-to-b from-[#F6F8FB] to-[#FFF2E7] p-[10px] shadow-[0_20px_45px_rgba(95,107,124,0.09)] max-md:h-[180px]">
+              <img src="images/role-5.png" alt="" class="h-full w-full rounded-[14px] object-cover">
+            </div>
+            <h3 class="mt-[14px] text-lg font-normal leading-[1.6] text-brandMuted">Product manager</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="mx-auto flex w-full max-w-[1240px] flex-col items-center px-4 pb-[88px] pt-[54px] text-center sm:px-6">
+        <h2 class="max-w-[760px] text-[clamp(36px,5vw,60px)] leading-[1.2] tracking-[-0.03em]">Not sure if you're eligible?</h2>
+        <p class="mt-[18px] max-w-[870px] text-2xl leading-[1.58] text-brandMuted">Calculate your chances and get detailed feedback from our team.</p>
+        <a href="#" class="mt-7 inline-flex min-h-[74px] items-center justify-center gap-2 rounded-full bg-brandPeach px-9 text-base font-medium text-white shadow-[0_18px_30px_rgba(255,187,138,0.34)] transition duration-200 hover:-translate-y-0.5 max-sm:w-full">
+          <svg class="h-[18px] w-[18px]" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+            <path d="M2 9H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+            <path d="M9 4L14 9L9 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+          </svg>
+          <span>Take a scoring test</span>
+        </a>
+      </section>
+
+      <section class="mx-auto w-full max-w-[1240px] px-4 pb-[82px] sm:px-6">
+        <div class="mb-12 max-w-[870px]">
+          <h2 class="text-[clamp(36px,5vw,60px)] leading-[1.2] tracking-[-0.03em]">Testimonials</h2>
+        </div>
+
+        <div class="grid items-center gap-6 xl:grid-cols-[55px_minmax(0,1fr)_55px]">
+          <button type="button" aria-label="Oldingi" class="hidden h-[55px] w-[55px] items-center justify-center rounded-full bg-white shadow-[0_15px_20px_rgba(106,122,129,0.09)] xl:inline-flex">
+            <span class="h-3 w-3 rotate-[-135deg] border-b-2 border-r-2 border-[#4B587C]"></span>
+          </button>
+
+          <div class="relative overflow-hidden rounded-[20px] bg-brandPeachSoft p-7">
+            <div class="pointer-events-none absolute right-[-180px] top-[-130px] h-[640px] w-[640px] rounded-full border-[58px] border-[#F6E9DF]/70"></div>
+            <div class="relative z-10 grid gap-12 xl:grid-cols-[310px_minmax(0,1fr)]">
+              <div class="rounded-[20px] bg-white p-[26px] shadow-[0_15px_20px_rgba(106,122,129,0.05)]">
+                <div class="mx-auto mb-[18px] flex h-[158px] w-[158px] items-center justify-center rounded-full bg-gradient-to-b from-[#F2C5A7] to-[#E39A7B] text-[42px] font-bold text-white">AK</div>
+                <h3 class="mb-5 text-center text-[22px]">Adriano K.</h3>
+                <div class="flex flex-wrap gap-[10px]">
+                  <span class="inline-flex rounded-[15px] bg-[#E4ECF9] px-[18px] py-[10px] text-lg leading-[1.4] text-brandMuted">Co-Founder</span>
+                  <span class="inline-flex rounded-[15px] bg-[#F7FAFF] px-[18px] py-[10px] text-lg leading-[1.4] text-brandMuted">CEO</span>
+                  <span class="inline-flex rounded-[15px] bg-[#F7FAFF] px-[18px] py-[10px] text-lg leading-[1.4] text-brandMuted">Game developer</span>
+                </div>
+              </div>
+
+              <div class="relative z-10 px-0 pb-[14px] pt-[26px] xl:pr-2">
+                <blockquote class="mb-[22px] max-w-[690px] text-[22px] leading-[1.68]">
+                  I was referred to Immigram by my Ukrainian colleague. What has surprised me the most? I was amazed how the Immigram Team understood the twists and turns of AI and algorithms I worked on.
+                </blockquote>
+                <p class="max-w-[700px] text-lg leading-[1.84] text-brandMuted">
+                  I have a broad experience in academic research with more than 30 published journal papers and book chapters related to Data Science, Machine Learning, Statistical Methods, Optimization, and Finance. At the end of the day, I came to Immigram for a visa and got the visa.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" aria-label="Keyingi" class="hidden h-[55px] w-[55px] items-center justify-center rounded-full bg-brandGreen shadow-[0_15px_20px_rgba(85,129,105,0.18)] xl:inline-flex">
+            <span class="h-3 w-3 rotate-45 border-b-2 border-r-2 border-white"></span>
+          </button>
+        </div>
+      </section>
+
+      <section class="mx-auto w-full max-w-[1240px] px-4 pb-[88px] sm:px-6">
+        <div class="mb-12 max-w-[870px]">
+          <h2 class="text-[clamp(36px,5vw,60px)] leading-[1.2] tracking-[-0.03em]">FAQ</h2>
+        </div>
+
+        <div class="grid gap-[18px]">
+          <details class="group rounded-[20px] bg-white px-7 py-[22px] shadow-[0_15px_20px_rgba(106,122,129,0.05)]">
+            <summary class="list-none cursor-pointer pr-[34px] text-[22px] leading-[1.68] [&::-webkit-details-marker]:hidden">
+              <div class="flex items-center justify-between gap-4">
+                <span>What does a Global Talent Visa offer?</span>
+                <span class="h-[10px] w-[10px] shrink-0 rotate-45 border-b-2 border-r-2 border-[#4B587C] transition duration-200 group-open:rotate-[-135deg] group-open:border-brandGreen"></span>
+              </div>
+            </summary>
+            <p class="mt-[10px] max-w-[1120px] text-lg leading-[1.72] text-[#325B65]">
+              It can provide a pathway to live and work in the UK with more flexibility than many employer-sponsored visa routes.
+            </p>
+          </details>
+
+          <details class="group rounded-[20px] bg-white px-7 py-[22px] shadow-[0_15px_20px_rgba(106,122,129,0.05)]">
+            <summary class="list-none cursor-pointer pr-[34px] text-[22px] leading-[1.68] [&::-webkit-details-marker]:hidden">
+              <div class="flex items-center justify-between gap-4">
+                <span>Who can apply for the Global Talent Visa?</span>
+                <span class="h-[10px] w-[10px] shrink-0 rotate-45 border-b-2 border-r-2 border-[#4B587C] transition duration-200 group-open:rotate-[-135deg] group-open:border-brandGreen"></span>
+              </div>
+            </summary>
+            <p class="mt-[10px] max-w-[1120px] text-lg leading-[1.72] text-[#325B65]">
+              Applicants with strong achievements or promising potential in digital technology, academia, research, arts, or culture may be eligible depending on the route.
+            </p>
+          </details>
+
+          <details open class="group rounded-[20px] bg-white px-7 py-[22px] shadow-[0_15px_20px_rgba(106,122,129,0.05)]">
+            <summary class="list-none cursor-pointer pr-[34px] text-[22px] leading-[1.68] text-brandGreen [&::-webkit-details-marker]:hidden">
+              <div class="flex items-center justify-between gap-4">
+                <span>What documents are required for the application?</span>
+                <span class="h-[10px] w-[10px] shrink-0 rotate-[-135deg] border-b-2 border-r-2 border-brandGreen transition duration-200"></span>
+              </div>
+            </summary>
+            <p class="mt-[10px] max-w-[1120px] text-lg leading-[1.72] text-[#325B65]">
+              Global Talent candidates in digital tech will need to attach a completed visa application form, a personal statement, a CV, recommendation letters, and evidence aligned with the relevant eligibility criteria.
+            </p>
+          </details>
+
+          <details class="group rounded-[20px] bg-white px-7 py-[22px] shadow-[0_15px_20px_rgba(106,122,129,0.05)]">
+            <summary class="list-none cursor-pointer pr-[34px] text-[22px] leading-[1.68] [&::-webkit-details-marker]:hidden">
+              <div class="flex items-center justify-between gap-4">
+                <span>What does Immigram offer?</span>
+                <span class="h-[10px] w-[10px] shrink-0 rotate-45 border-b-2 border-r-2 border-[#4B587C] transition duration-200 group-open:rotate-[-135deg] group-open:border-brandGreen"></span>
+              </div>
+            </summary>
+            <p class="mt-[10px] max-w-[1120px] text-lg leading-[1.72] text-[#325B65]">
+              We help with eligibility review, document preparation, case support, and clearer visibility into the full relocation workflow.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+
+    <footer class="relative mx-auto mb-10 grid w-full max-w-[1240px] gap-[34px] rounded-[20px] bg-brandFooter p-7 text-white sm:px-10 sm:py-10 lg:grid-cols-[minmax(0,1.35fr)_repeat(3,minmax(140px,1fr))]">
+      <a href="#" class="flex items-start gap-5">
+        <span class="relative h-12 w-[76px] shrink-0" aria-hidden="true">
+          <span class="absolute left-0 top-0 h-[22px] w-[66px] rounded-full border-[3px] border-brandGreen"></span>
+          <span class="absolute bottom-0 left-0 h-[22px] w-[66px] rounded-full border-[3px] border-brandPeach"></span>
+        </span>
+        <span class="flex flex-col gap-1">
+          <strong class="text-[29px] font-bold tracking-[-0.03em]">URelocation</strong>
+          <small class="max-w-[360px] text-[13px] leading-[1.5] text-[#707882]">All immigration advice is provided by OISC regulated partner. Ref No. F202100337</small>
+        </span>
+      </a>
+
+      <div class="flex flex-col gap-[14px]">
+        <h3 class="mb-3 text-lg font-medium leading-[2.06] text-[#FDFDFD]">Main menu</h3>
+        <a href="#" class="text-base leading-[1.45] text-[#707882]">Home</a>
+        <a href="#" class="text-base leading-[1.45] text-[#707882]">Services</a>
+        <a href="#" class="text-base leading-[1.45] text-[#707882]">Blog</a>
+        <a href="#" class="text-base leading-[1.45] text-[#707882]">Contact</a>
+      </div>
+
+      <div class="flex flex-col gap-[14px]">
+        <h3 class="mb-3 text-lg font-medium leading-[2.06] text-[#FDFDFD]">Address</h3>
+        <p class="text-base leading-[1.45] text-[#707882]">132-134 Lots Rd, Chelsea, London SW10 0RJ</p>
+      </div>
+
+      <div class="flex flex-col gap-[14px]">
+        <h3 class="mb-3 text-lg font-medium leading-[2.06] text-[#FDFDFD]">Follow us</h3>
+        <div class="flex gap-[10px]">
+          <a href="#" aria-label="Instagram" class="inline-flex h-10 w-[41px] items-center justify-center rounded-full bg-[#272A2D] text-xs font-bold text-[#707882]">IG</a>
+          <a href="#" aria-label="Facebook" class="inline-flex h-10 w-[41px] items-center justify-center rounded-full bg-[#272A2D] text-xs font-bold text-[#707882]">FB</a>
+          <a href="#" aria-label="Twitter" class="inline-flex h-10 w-[41px] items-center justify-center rounded-full bg-[#272A2D] text-xs font-bold text-[#707882]">TW</a>
+          <a href="#" aria-label="LinkedIn" class="inline-flex h-10 w-[41px] items-center justify-center rounded-full bg-[#272A2D] text-xs font-bold text-[#707882]">IN</a>
+        </div>
+      </div>
+
+      <a href="#" aria-label="Yuqoriga" class="mt-3 inline-flex h-[55px] w-[55px] items-center justify-center rounded-full bg-[#272A2D] shadow-[0_15px_20px_rgba(106,122,129,0.09)] lg:absolute lg:bottom-[42px] lg:right-[-28px] lg:mt-0">
+        <span class="h-3 w-3 rotate-[-45deg] border-b-2 border-r-2 border-brandGreen"></span>
+      </a>
+    </footer>
+  </div>
+</body>
+</html>
